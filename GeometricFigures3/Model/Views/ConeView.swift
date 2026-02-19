@@ -18,6 +18,7 @@ struct ConeView: View {
             
             
             Text("Radius")
+                .font(Font.title)
             
             
             Slider(
@@ -30,6 +31,8 @@ struct ConeView: View {
             Spacer()
             
             Text ("Slant Height")
+                .font(Font.title)
+
 
             Slider(
                 value: $currentCone.slantHeight,
