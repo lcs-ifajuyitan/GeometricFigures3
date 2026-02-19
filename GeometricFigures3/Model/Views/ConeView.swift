@@ -8,8 +8,39 @@
 import SwiftUI
 
 struct ConeView: View {
+    @State var currentCone = Cone(radius: 10, slantHeight: 5)
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+        VStack{
+            
+            Image("ConeDiagram")
+                .resizable()
+                .scaledToFit()
+            
+            
+            Text("Radius")
+            
+            
+            Slider(
+                value: $currentCone.radius,
+                in: 1...100,
+                step: 1.0
+            )
+            Text("Radius is \(currentCone.radius.formatted())")
+            
+            Spacer()
+            
+            Text ("Slant Height")
+
+            Slider(
+                value: $currentCone.slantHeight,
+                in: 1...100,
+                step: 1.0
+            )
+            Text("Slant height is \(currentCone.slantHeight.formatted())")
+            Spacer()
+        }
+        .padding()
+        
     }
 }
 

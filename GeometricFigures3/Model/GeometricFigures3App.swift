@@ -11,7 +11,7 @@ import SwiftUI
 struct GeometricFigures3App: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ConeView()
         }
     }
 }

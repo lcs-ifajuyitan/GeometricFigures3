@@ -11,8 +11,8 @@ protocol Describable {
 }
 
 struct Cone {
-    let radius: Double
-    let slantHeight: Double
+    var radius: Double
+    var slantHeight: Double
     var baseArea: Double {
         return Double.pi * radius * radius
     }

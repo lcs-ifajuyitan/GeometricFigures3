@@ -6,17 +6,20 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		97EA10C02F4686260091AAB2 /* Cone1.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97EA10BC2F4686260091AAB2 /* Cone1.swift */; };
+		97EA10C22F4686260091AAB2 /* GeometricFigures3App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97EA10BE2F4686260091AAB2 /* GeometricFigures3App.swift */; };
+		97EA10C32F4686260091AAB2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 97EA10BB2F4686260091AAB2 /* Assets.xcassets */; };
+		97EA10C92F4687130091AAB2 /* ConeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97EA10C82F4687130091AAB2 /* ConeView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		97EA10A72F46731B0091AAB2 /* GeometricFigures3.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GeometricFigures3.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		97EA10BB2F4686260091AAB2 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		97EA10BC2F4686260091AAB2 /* Cone1.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Cone1.swift; sourceTree = "<group>"; };
+		97EA10BE2F4686260091AAB2 /* GeometricFigures3App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeometricFigures3App.swift; sourceTree = "<group>"; };
+		97EA10C82F4687130091AAB2 /* ConeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConeView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		97EA10A92F46731B0091AAB2 /* GeometricFigures3 */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = GeometricFigures3;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		97EA10A42F46731B0091AAB2 /* Frameworks */ = {
@@ -32,7 +35,7 @@
 		97EA109E2F46731B0091AAB2 = {
 			isa = PBXGroup;
 			children = (
-				97EA10A92F46731B0091AAB2 /* GeometricFigures3 */,
+				97EA10BF2F4686260091AAB2 /* GeometricFigures3 */,
 				97EA10A82F46731B0091AAB2 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +46,33 @@
 				97EA10A72F46731B0091AAB2 /* GeometricFigures3.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		97EA10BF2F4686260091AAB2 /* GeometricFigures3 */ = {
+			isa = PBXGroup;
+			children = (
+				97EA10C62F4686A00091AAB2 /* Model */,
+				97EA10BB2F4686260091AAB2 /* Assets.xcassets */,
+			);
+			path = GeometricFigures3;
+			sourceTree = "<group>";
+		};
+		97EA10C62F4686A00091AAB2 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				97EA10BE2F4686260091AAB2 /* GeometricFigures3App.swift */,
+				97EA10BC2F4686260091AAB2 /* Cone1.swift */,
+				97EA10C72F4686C40091AAB2 /* Views */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		97EA10C72F4686C40091AAB2 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				97EA10C82F4687130091AAB2 /* ConeView.swift */,
+			);
+			path = Views;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -59,9 +89,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				97EA10A92F46731B0091AAB2 /* GeometricFigures3 */,
 			);
 			name = GeometricFigures3;
 			packageProductDependencies = (
@@ -109,6 +136,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				97EA10C32F4686260091AAB2 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +147,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				97EA10C02F4686260091AAB2 /* Cone1.swift in Sources */,
+				97EA10C22F4686260091AAB2 /* GeometricFigures3App.swift in Sources */,
+				97EA10C92F4687130091AAB2 /* ConeView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
